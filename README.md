@@ -5,7 +5,7 @@
 
 # Schema Mappings for Open Cybersecurity Schema Framework
 
-Contact author: <lipyeow.lim@databricks.com>
+Contact author: <cybersecurity@databricks.com>
 Co-authors: Databricks cybersecurity SME members
 
 This solution accelerator provides sample code for mapping various types of security logs to the Open Cybersecurity Schema Framework (OCSF) via structured streaming (schema-on-write), Delta Live Tables (schema-on-write), and/or views (schema-on-read). Note that the schema-on-read and schema-on-write approaches are not mutually exclusive: some tables can use schema-on-write and some tables can use schema-on-read.
